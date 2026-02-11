@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://2hm4y75qacrx"]
+
+[ext_resource type="Script" uid="uid://b1am3f08migd7" path="res://main.gd" id="1_ig7tw"]
+
+[node name="Node2D" type="Control" unique_id=753638778]
+layout_mode = 3
+anchors_preset = 0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("1_ig7tw")
+
+[node name="TextEdit" type="TextEdit" parent="." unique_id=1943121323]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -528.0
+offset_top = -77.0
+offset_right = -109.0
+offset_bottom = 72.0
+grow_horizontal = 0
+placeholder_text = "Add name here"
+wrap_mode = 1
+scroll_fit_content_height = true
+scroll_fit_content_width = true
+
+[node name="Button" type="Button" parent="." unique_id=1295788346]
+layout_mode = 1
+offset_left = 142.0
+offset_top = -81.0
+offset_right = 446.0
+offset_bottom = 74.0
+text = "Accept"
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=95938713]
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
